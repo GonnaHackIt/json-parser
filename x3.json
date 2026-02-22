@@ -1,0 +1,60 @@
+{
+  "string_basic": "Hello, JSON!",
+  "string_escaped": "Quotes: \\\" Backslash: \\\\ Slash: \\/",
+  "string_control_escapes": "Tab:\\t NewLine:\\n CarriageReturn:\\r Backspace:\\b FormFeed:\\f",
+  "string_unicode": "Unicode character: \u00A9 and \uA0BC",
+  "string_combined": "Combo: Line1\\nLine2\\tTabbed\\b\\f\\r\\\"Quote\\\"\\\\Backslash\\u1234",
+  
+  "number_zero": 0,
+  "number_negative_zero": -0,
+  "number_integer": 1234567890,
+  "number_negative": -987654321,
+  "number_float": 3.14159265358979,
+  "number_negative_float": -2.718281828,
+  "number_exponent": 6.022e23,
+  "number_exponent_negative": -1.6e-19,
+  "number_exponent_uppercase": 1.0E10,
+
+  "boolean_true": true,
+  "boolean_false": false,
+
+  "null_value": null,
+
+  "empty_object": {},
+  "empty_array": [],
+
+  "nested_object": {
+    "level1": {
+      "level2": {
+        "level3": {
+          "level4": {
+            "deepKey": "deepValue"
+          }
+        }
+      }
+    }
+  },
+
+  "array_mixed": [
+    "string",
+    123,
+    -45.6,
+    0e0,
+    true,
+    false,
+    null,
+    {
+      "inside_array_object": "value"
+    },
+    [
+      "nested", "array", 123
+    ]
+  ],
+
+  "edge_values": {
+    "min_float": 5e-324,
+    "max_float": 1.7976931348623157e+308,
+    "min_int32": -2147483648,
+    "max_int32": 2147483647
+  }
+}
